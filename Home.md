@@ -9,7 +9,7 @@ in deutsch oder auch jeder anderen Sprache ansehen.
 
 ## Quick-Log
 
-* Volarodeo ist gerade im Aufbau, also bitte ich noch um etwas Geduld bis wenigstes 10% der endgültigen Funktionalität für die Version 1 realisiert sind und dann gibt es eine MINOR-Version
+* Volarodeo ist gerade im Aufbau, also bitte ich noch um etwas Geduld bis wenigstes 10% der endgültigen Funktionalität für die Version 0.2 realisiert sind und dann gibt es eine entsprechende MINOR-Version.
 
 * Kompiliert wird die Software mit `./configure.sh` und dann `make`. `source ./configure.sh`. 
 
