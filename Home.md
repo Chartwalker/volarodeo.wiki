@@ -1,4 +1,4 @@
-# Willkommen - dont panic
+# Willkommen - don't panic
 
 ich wenn ich den Code in englischer Sprache verfasse, möchte die die Doku und das WIKI in deutsch verfassen. 
 
