@@ -11,11 +11,13 @@ in deutsch oder auch jeder anderen Sprache ansehen.
 
 * Volarodeo ist gerade im Aufbau, also bitte ich noch um etwas Geduld bis wenigstes 10% der endgültigen Funktionalität für die Version 0.2 realisiert sind und dann gibt es eine entsprechende MINOR-Version.
 
-* Kompiliert wird die Software mit `./configure.sh` und dann `make`. `source ./configure.sh`. 
+* Kompiliert wird die Software mit `./configure.sh` und dann `make`. `source ./configure.sh`. Autoconf und anderer Krampf, der einem schnell über den Kopf wächst, wird hier nicht eingebaut. Das Script `./configure.sh` liest Systemvariablen und vordefinierte Anfangzustände aus und erzeugt günstige Startwert, optimale Parameter und default Werte, da dann die Anwendung überschreiben kann, aber erstmal wohldefiniert startet.
 
-Dies baut zwei Files ein `config.mk` welches in alle Makefiles und ein `config.h` was in alle Toplevel-Quelltexte eingebunden wird und die Plattformabhängigkeiten behandelt, die die glib nicht klären kann, also falls welche auftreten sollten. 
+Die Bezeichner sind von links (abstrakt und allgemein) nach rechts (konkret und detailiert) geordnet und kommentiert. Aus diese Weise ergibt sich bei alphabetischer Soriterung auch eine sachliche Ordnung. 
 
-Außerdem wird nebenbei das spec-File für dir rpm-Welt und das snapyaml für die deb-Welt erzeugt. 
+Die `./configure.sh` baut auch zwei Files ein `./src/config.mk` welches in alle Makefiles und ein `./src/config.h` was in alle Toplevel-Headerfiles eingebunden wird und die Plattformabhängigkeiten behandelt, die die glib nicht klären kann, also falls überhaupt mal Probleme auftreten sollten. Die Header-Files werden durch das Makefile in das spätere include-Verzeichnis kopiert.
+
+Außerdem wird nebenbei das spec-File für die yast/rpm-Welt und das `snapcraft.yaml` für die snap/deb-Welt erzeugt. 
 
 Sollte es notwendig werden irgend etwas plattformabhäniges anzupassen, dann nur in der `./configure.sh` und dies bewirkt die Änderungen an allen Stellem im Quelltextbaum und wenn nicht ist es meine Aufgabe die Quellen so anzupassen, daß die `./configure.sh` diese Unterschiede genau nur dort behandelt wo es notwendig ist und nicht global. Die fertige Anwendung steht dann im `./install` Ordner und kann dann mit tar und gzip gepackt werden.
 
