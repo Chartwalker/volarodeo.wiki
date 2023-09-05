@@ -11,7 +11,7 @@ in deutsch oder auch jeder anderen Sprache ansehen.
 
 * Volarodeo ist gerade im Aufbau, also bitte ich noch um etwas Geduld bis wenigstes 10% der endgültigen Funktionalität für die Version 0.2 realisiert sind und dann gibt es eine entsprechende MINOR-Version.
 
-* Kompiliert wird die Software mit `source /configure.sh` und dann `make`. 
+* Kompiliert wird die Software mit `source ./configure.sh` und dann `make`. 
 
 Autoconf und anderer Krampf, der einem schnell über den Kopf wächst, wird hier nicht eingebaut. Das Script `./configure.sh` liest Systemvariablen und vordefinierte Anfangzustände aus und erzeugt günstige Startwerte, optimale Parameter und alle default Werte, da dann die Anwendung später überschreiben kann, aber erstmal alles wohldefiniert startet.
 
