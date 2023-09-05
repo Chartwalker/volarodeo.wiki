@@ -4,8 +4,8 @@ ich werde den Code in englischer Sprache verfassen, aber möchte die Doku und da
 
 Es gibt heute eine Menge moderne Möglichkeiten ganze Webseiten bei Google Translator in Echtzeit zu übersetzen.
 
-[Insofern kann jeder diese Seite bei Google-Übersetzer in deutsch oder auch jeder anderen Sprache ansehen](https://github-com.translate.goog/Chartwalker/Volarodeo?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp) 
-in deutsch oder auch jeder anderen Sprache ansehen.
+[Insofern kann jeder diese Seite bei Google-Übersetzer in deutsch oder auch jeder anderen Sprache ansehen.](https://github-com.translate.goog/Chartwalker/Volarodeo?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp) 
+
 
 ## Quick-Log
 
