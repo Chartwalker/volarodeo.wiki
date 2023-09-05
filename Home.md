@@ -1,8 +1,8 @@
 # Willkommen - don't panic
 
-ich wenn ich den Code in englischer Sprache verfasse, möchte die die Doku und das WIKI in deutsch verfassen. 
+ich werde den Code in englischer Sprache verfassen, aber möchte die Doku und das WIKI in deutsch verfassen. 
 
-Es gibt heute eine Menge Möglichkeiten ganze Webseiten bei Google Translator in Echtzeit zu übersetzen.
+Es gibt heute eine Menge moderne Möglichkeiten ganze Webseiten bei Google Translator in Echtzeit zu übersetzen.
 
 Insofern kann jeder diese Seite bei [Google-Übersetzer](https://github-com.translate.goog/Chartwalker/Volarodeo?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp)
 in deutsch oder auch jeder anderen Sprache ansehen.
@@ -11,15 +11,17 @@ in deutsch oder auch jeder anderen Sprache ansehen.
 
 * Volarodeo ist gerade im Aufbau, also bitte ich noch um etwas Geduld bis wenigstes 10% der endgültigen Funktionalität für die Version 0.2 realisiert sind und dann gibt es eine entsprechende MINOR-Version.
 
-* Kompiliert wird die Software mit `./configure.sh` und dann `make`. `source ./configure.sh`. Autoconf und anderer Krampf, der einem schnell über den Kopf wächst, wird hier nicht eingebaut. Das Script `./configure.sh` liest Systemvariablen und vordefinierte Anfangzustände aus und erzeugt günstige Startwert, optimale Parameter und default Werte, da dann die Anwendung überschreiben kann, aber erstmal wohldefiniert startet.
+* Kompiliert wird die Software mit `./configure.sh` und dann `make`. `source ./configure.sh`. 
 
-Die Bezeichner sind von links (abstrakt und allgemein) nach rechts (konkret und detailiert) geordnet und kommentiert. Aus diese Weise ergibt sich bei alphabetischer Soriterung auch eine sachliche Ordnung. 
+Autoconf und anderer Krampf, der einem schnell über den Kopf wächst, wird hier nicht eingebaut. Das Script `./configure.sh` liest Systemvariablen und vordefinierte Anfangzustände aus und erzeugt günstige Startwerte, optimale Parameter und alle default Werte, da dann die Anwendung später überschreiben kann, aber erstmal alles wohldefiniert startet.
 
-Die `./configure.sh` baut auch zwei Files ein `./src/config.mk` welches in alle Makefiles und ein `./src/config.h` was in alle Toplevel-Headerfiles eingebunden wird und die Plattformabhängigkeiten behandelt, die die glib nicht klären kann, also falls überhaupt mal Probleme auftreten sollten. Die Header-Files werden durch das Makefile in das spätere include-Verzeichnis kopiert.
+Die Bezeichner sind von links (abstrakt und allgemein) nach rechts (konkret und detailiert) geordnet und kommentiert. Auf diese Weise ergibt sich bei alphabetischer Sortierung auch eine sachliche Ordnung.
 
-Außerdem wird nebenbei das spec-File für die yast/rpm-Welt und das `snapcraft.yaml` für die snap/deb-Welt erzeugt. 
+Die `./configure.sh` baut auch zwei Files und zwar ein `./src/config.mk` welches in alle Makefiles und ein `./src/config.h` was in alle Toplevel-Headerfiles eingebunden wird und die Plattformabhängigkeiten behandelt, die glib nicht ohne etwas Hilfe selbst klären kann, also falls überhaupt mal Probleme auftreten sollte. Die Header-Files werden durch das Makefile in das spätere include-Verzeichnis kopiert.
 
-Sollte es notwendig werden irgend etwas plattformabhäniges anzupassen, dann nur in der `./configure.sh` und dies bewirkt die Änderungen an allen Stellem im Quelltextbaum und wenn nicht ist es meine Aufgabe die Quellen so anzupassen, daß die `./configure.sh` diese Unterschiede genau nur dort behandelt wo es notwendig ist und nicht global. Die fertige Anwendung steht dann im `./install` Ordner und kann dann mit tar und gzip gepackt werden.
+Außerdem wird nebenbei das `spec-File` für die yast/rpm-Welt und das `snapcraft.yaml` für die snap/deb-Welt erzeugt. 
+
+Sollte es notwendig werden irgend etwas plattformabhängiges anzupassen, dann nur in der `./configure.sh` und dies bewirkt die Änderungen an allen Stellem im Quelltextbaum und wenn nicht passieren sollte, dann ist es meine Aufgabe die Quellen so anzupassen, daß die `./configure.sh` diese Unterschiede genau nur dort behandelt, wo es wirklich notwendig ist und nicht global. Die fertige Anwendung steht dann wieder im `./install` Ordner und kann dann mit tar und gzip gepackt werden.
 
 * Am 11.08.23 habe ich das `./configure.sh` erheblich erweitert und werde dies in die anderen Projekte später ebenso einbauen, aber erstmal hat dieses Projekt hier Vorrang und alle Neuigkeiten werden auch hier erstmal eingebaut und getestet.
 
